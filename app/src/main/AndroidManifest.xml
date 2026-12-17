@@ -10,6 +10,7 @@
 
     <application
         android:label="Müziklerim"
+        android:icon="@drawable/muzik_ikon"
         android:icon="@android:drawable/ic_media_play"
         android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
         <activity android:name=".MainActivity" android:exported="true">
